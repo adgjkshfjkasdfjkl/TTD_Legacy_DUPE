@@ -4,7 +4,7 @@ end)
 
 game.Players.PlayerAdded:Connect(function(plr)
 	if plr.Name == 'Fastcr7396' then
-		task.wait(5)
+		task.wait(10)
 		local args = {
 			[1] = {
 				[1] = {
